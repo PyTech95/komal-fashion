@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Homepage -->
+  <url>
+    <loc>https://komaldubey.com/</loc>
+    <lastmod>2026-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://customer-assets.emergentagent.com/job_komal-fashion-port/artifacts/01t8c5xn_image.png</image:loc>
+      <image:title>Komal Dubey - Fashion Consultant and Model</image:title>
+      <image:caption>Komal Dubey professional fashion portfolio photo</image:caption>
+    </image:image>
+  </url>
+  
+  <!-- About Section -->
+  <url>
+    <loc>https://komaldubey.com/#about</loc>
+    <lastmod>2026-01-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- Specialties Section -->
+  <url>
+    <loc>https://komaldubey.com/#specialties</loc>
+    <lastmod>2026-01-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Portfolio Section -->
+  <url>
+    <loc>https://komaldubey.com/#portfolio</loc>
+    <lastmod>2026-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://customer-assets.emergentagent.com/job_style-portfolio-9/artifacts/jvf8wu2n_3.jpeg</image:loc>
+      <image:title>Komal Dubey Fashion Portfolio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://customer-assets.emergentagent.com/job_komal-fashion-port/artifacts/397elkan_4.jpeg</image:loc>
+      <image:title>Komal Dubey Commercial Model Photo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://customer-assets.emergentagent.com/job_komal-fashion-port/artifacts/xy2uembn_6.jpeg</image:loc>
+      <image:title>Komal Dubey Lifestyle Photo</image:title>
+    </image:image>
+  </url>
+  
+  <!-- Reels Section -->
+  <url>
+    <loc>https://komaldubey.com/#reels</loc>
+    <lastmod>2026-01-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <!-- Contact Section -->
+  <url>
+    <loc>https://komaldubey.com/#contact</loc>
+    <lastmod>2026-01-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>

@@ -1,0 +1,192 @@
+{
+  "design_guidelines": {
+    "project_name": "Komal Dubey - Fashion Portfolio",
+    "design_persona": "E1: The Anti-AI Designer - Mode: Editorial Minimalist",
+    "theme": {
+      "mode": "light-dark-hybrid",
+      "primary_palette": {
+        "background": "#050505",
+        "foreground": "#FFFFFF",
+        "accent": "#FFFFFF",
+        "secondary_background": "#121212",
+        "surface": "#0A0A0A"
+      },
+      "secondary_palette": {
+        "neutral_100": "#F5F5F5",
+        "neutral_200": "#E5E5E5",
+        "neutral_800": "#262626",
+        "neutral_900": "#171717"
+      },
+      "functional_colors": {
+        "error": "#FF3B30",
+        "success": "#34C759",
+        "warning": "#FFCC00"
+      },
+      "gradients": {
+        "hero_overlay": "linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.8))",
+        "subtle_glow": "radial-gradient(circle at center, rgba(255,255,255,0.08) 0%, rgba(0,0,0,0) 70%)"
+      }
+    },
+    "typography": {
+      "font_family": {
+        "headings": "\"Playfair Display\", serif",
+        "body": "\"Mulish\", sans-serif",
+        "accent": "\"Cormorant Garamond\", serif"
+      },
+      "scale": {
+        "hero": "text-6xl md:text-8xl lg:text-9xl tracking-tighter leading-none",
+        "h1": "text-5xl md:text-7xl tracking-tight",
+        "h2": "text-4xl md:text-5xl tracking-tight",
+        "h3": "text-3xl md:text-4xl",
+        "body_large": "text-xl md:text-2xl font-light leading-relaxed",
+        "body": "text-base md:text-lg leading-relaxed text-neutral-400",
+        "caption": "text-xs tracking-[0.2em] uppercase"
+      },
+      "imports": [
+        "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,900;1,400&family=Mulish:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&display=swap"
+      ]
+    },
+    "layout_system": {
+      "container": {
+        "max_width": "max-w-screen-2xl",
+        "padding": "px-6 md:px-12 lg:px-24",
+        "section_spacing": "py-24 md:py-32 lg:py-40"
+      },
+      "grid_strategies": {
+        "gallery": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-12 gap-x-8",
+        "bento": "grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 gap-4",
+        "editorial": "grid grid-cols-12 gap-6"
+      },
+      "spacing_scale": {
+        "section_gap": "gap-24",
+        "element_gap": "gap-8"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-white text-black px-8 py-4 rounded-full font-medium hover:bg-neutral-200 transition-all duration-300 tracking-wide text-sm uppercase",
+        "secondary": "border border-white/20 text-white px-8 py-4 rounded-full hover:bg-white/10 transition-all duration-300 tracking-wide text-sm uppercase",
+        "text_link": "text-white/80 hover:text-white underline-offset-8 hover:underline decoration-1 transition-colors"
+      },
+      "cards": {
+        "portfolio_item": "group relative aspect-[3/4] overflow-hidden bg-neutral-900",
+        "feature_card": "p-8 border border-white/10 bg-white/5 backdrop-blur-sm hover:bg-white/10 transition-all duration-500"
+      },
+      "navigation": {
+        "wrapper": "fixed top-0 left-0 w-full z-50 mix-blend-difference text-white py-6 px-6 md:px-12 flex justify-between items-center",
+        "logo": "font-heading text-2xl font-bold tracking-tighter"
+      }
+    },
+    "visual_enhancers": {
+      "textures": {
+        "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E\")"
+      },
+      "effects": {
+        "glass": "backdrop-blur-xl bg-black/30 border border-white/10",
+        "hover_lift": "hover:-translate-y-2 transition-transform duration-500 ease-out"
+      },
+      "border_radius": {
+        "default": "rounded-none",
+        "soft": "rounded-lg",
+        "pill": "rounded-full"
+      }
+    },
+    "motion": {
+      "library": "framer-motion",
+      "settings": {
+        "spring_slow": { "type": "spring", "stiffness": 50, "damping": 20 },
+        "ease_out": { "duration": 0.8, "ease": [0.22, 1, 0.36, 1] }
+      },
+      "scroll": "lenis",
+      "micro_interactions": {
+        "hover_scale": "scale-105",
+        "text_reveal": "staggered-char"
+      }
+    },
+    "image_assets": {
+      "hero_slider": [
+        {
+          "url": "https://images.unsplash.com/photo-1630649740072-90a21393545d?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Komal Dubey Editorial Portrait White Blazer",
+          "category": "hero"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1760517487552-48a1ed971416?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "High Fashion Dramatic Lighting",
+          "category": "hero"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1699635817720-c6566cf68d43?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Urban Chic Fashion",
+          "category": "hero"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1760512901586-f70030a53cd1?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Black Jacket Mood",
+          "category": "hero"
+        },
+         {
+          "url": "https://images.unsplash.com/photo-1521722776011-39ec91e0c14b?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Runway Floral Dark",
+          "category": "hero"
+        },
+         {
+          "url": "https://images.unsplash.com/photo-1502230207279-e4296b2c108e?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Red Dress Editorial",
+          "category": "hero"
+        }
+      ],
+      "gallery": [
+        {
+           "url": "https://images.unsplash.com/photo-1760551600512-c1abd56598ed?crop=entropy&cs=srgb&fm=jpg&q=85",
+           "alt": "Luxury Lifestyle Car",
+           "category": "gallery"
+        },
+        {
+           "url": "https://images.unsplash.com/photo-1699635818156-3143624619a3?crop=entropy&cs=srgb&fm=jpg&q=85",
+           "alt": "Street Fashion Walk",
+           "category": "gallery"
+        },
+        {
+           "url": "https://images.unsplash.com/photo-1699635818292-6943dd77f07c?crop=entropy&cs=srgb&fm=jpg&q=85",
+           "alt": "Urban Talking Phone",
+           "category": "gallery"
+        },
+        {
+           "url": "https://images.unsplash.com/photo-1686264098464-84f19b2cbd4f?crop=entropy&cs=srgb&fm=jpg&q=85",
+           "alt": "Pink Dress Motion",
+           "category": "gallery"
+        },
+        {
+           "url": "https://images.unsplash.com/photo-1761882114165-e1616d042341?crop=entropy&cs=srgb&fm=jpg&q=85",
+           "alt": "Male Model Tattoos B&W",
+           "category": "gallery"
+        },
+        {
+           "url": "https://images.unsplash.com/photo-1761882469824-f77e7c07e85a?crop=entropy&cs=srgb&fm=jpg&q=85",
+           "alt": "Male Model Glasses B&W",
+           "category": "gallery"
+        }
+      ],
+      "about_bg": "https://images.unsplash.com/photo-1630649740072-90a21393545d?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    "universal_guidelines": [
+      "Use 'framer-motion' for all animations. Do not use CSS transitions for layout changes.",
+      "Ensure all text has sufficient contrast. Use APCA guidelines.",
+      "Images must be lazy-loaded.",
+      "Use 'lucide-react' for icons.",
+      "Interactive elements must have 'data-testid'.",
+      "Do NOT use gradients for backgrounds. Use solid colors or subtle noise textures.",
+      "Typography must be responsive. Use 'clamp()' or Tailwind's responsive prefixes."
+    ],
+    "instructions_to_main_agent": [
+      "1. Install 'framer-motion', '@studio-freight/lenis', 'lucide-react'.",
+      "2. Configure Tailwind with the provided colors and fonts.",
+      "3. Create the 'Hero' section with a full-screen slider using the images provided.",
+      "4. Build the 'About' section with a split layout (Image + Text).",
+      "5. Implement the 'Gallery' using a masonry grid.",
+      "6. Ensure the navigation is sticky and changes style on scroll.",
+      "7. Use the 'Playfair Display' font for all headings to achieve the luxury look."
+    ]
+  }
+}

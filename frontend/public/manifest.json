@@ -1,0 +1,29 @@
+{
+  "short_name": "Komal Dubey",
+  "name": "Komal Dubey - Fashion Consultant & Model",
+  "description": "Professional Fashion Consultant, Model, and Lifestyle Blogger based in India. Specializing in fashion styling and brand collaborations.",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#050505",
+  "background_color": "#050505",
+  "categories": ["fashion", "lifestyle", "portfolio"],
+  "lang": "en-IN",
+  "orientation": "portrait-primary"
+}
